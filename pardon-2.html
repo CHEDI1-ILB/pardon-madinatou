@@ -38,6 +38,8 @@ section{position:relative;z-index:2;min-height:100vh;padding:6rem 1.5rem;display
 .eyebrow{font-size:.65rem;letter-spacing:.35em;text-transform:uppercase;color:var(--rose-dark);margin-bottom:1.2rem;font-weight:600}
 .reveal{opacity:0;transform:translateY(30px);transition:opacity 1s ease,transform 1s cubic-bezier(.2,.8,.2,1)}.reveal.visible{opacity:1;transform:translateY(0)}
 .ornament{width:100px;height:1px;background:linear-gradient(90deg,transparent,var(--gold),transparent);margin:2rem auto;position:relative}.ornament:after{content:"♥";position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);background:var(--cream);padding:0 .7rem;color:var(--gold);font-size:.7rem}
+.scroll-hint{display:block;margin-top:2.5rem;font-size:1.6rem;color:var(--gold);animation:scrollBounce 1.5s ease-in-out infinite;cursor:pointer}
+@keyframes scrollBounce{0%,100%{transform:translateY(0);opacity:.35}50%{transform:translateY(8px);opacity:1}}
 .announce-title{max-width:700px;font-size:clamp(2.3rem,6vw,4rem);font-weight:500;line-height:1.05}
 .photo-frame{position:relative;width:min(280px,75vw);aspect-ratio:3/4;padding:10px;background:white;box-shadow:0 25px 60px rgba(160,110,120,.22);transform:rotate(-2deg);transition:.6s}.photo-frame:hover{transform:rotate(0) scale(1.02)}
 .photo-inner{width:100%;height:100%;background:linear-gradient(145deg,#f9dfe3,#f3cbd2);display:flex;align-items:center;justify-content:center;overflow:hidden}.photo-inner img{width:100%;height:100%;object-fit:cover}.photo-placeholder{font-family:"Cormorant Garamond";font-size:1.2rem;color:var(--rose-dark)}
@@ -92,6 +94,7 @@ footer{text-align:center;padding:3rem 1rem;color:var(--soft);font-size:.65rem;le
   <p class="eyebrow reveal">Avant toute chose</p>
   <h2 class="announce-title reveal">Je n'ai pas su te traiter comme tu le méritais.</h2>
   <div class="ornament reveal"></div>
+  <div class="scroll-hint reveal">↓</div>
 </section>
 
 <section id="portrait">
